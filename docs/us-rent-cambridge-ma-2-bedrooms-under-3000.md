@@ -1,0 +1,12 @@
+# 126 2-Bedroom Apartments for Rent in Cambridge, MA Under $3,000
+
+> 2-Bedroom Apartments for Rent in Cambridge, MA Under $3,000: 126 listings, from $2,313. Median $2,800/mo. Prices in USD per month. Figures from active…
+
+## Highlights
+
+1. How many 2-bedroom apartments for rent in Cambridge, MA under $3,000 are there? 126 active listings as of December 18, 2026, without duplicates.
+2. What is the median rent of 2-bedroom apartments for rent in Cambridge, MA under $3,000? There are 126 2-bedroom apartments for rent in Cambridge, MA under $3,000 today. The median rent is $2,800 per month; 8 in 10 are between $2,495 and $3,000. Per sq ft: $3.73.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/rent/cambridge-ma/2-bedrooms-under-3000](https://www.aptologia.com/us/rent/cambridge-ma/2-bedrooms-under-3000)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0

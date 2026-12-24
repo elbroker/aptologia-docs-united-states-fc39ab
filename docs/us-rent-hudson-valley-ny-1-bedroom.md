@@ -1,0 +1,12 @@
+# 18 1-Bedroom Apartments for Rent in Hudson Valley, NY
+
+> 1-Bedroom Apartments for Rent in Hudson Valley, NY: 18 listings, from $1,650. Median $2,375/mo. Prices in USD per month. Figures from active listings,…
+
+## At a glance
+
+1. What is the median rent of 1-bedroom apartments for rent in Hudson Valley, NY? There are 18 1-bedroom apartments for rent in Hudson Valley, NY today. The median rent is $2,375 per month; 8 in 10 are between $1,650 and $4,275. Per sq ft: $2.99.
+2. How many 1-bedroom apartments for rent in Hudson Valley, NY are there? 18 active listings as of December 18, 2026, without duplicates.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/rent/hudson-valley-ny/1-bedroom](https://www.aptologia.com/us/rent/hudson-valley-ny/1-bedroom)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
